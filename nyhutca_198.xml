@@ -1,0 +1,322 @@
+<?xml version="1.0"?>
+<ead xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd"
+xmlns:ns2="http://www.w3.org/1999/xlink"
+xmlns="urn:isbn:1-931666-22-9"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <eadheader audience="internal" countryencoding="iso3166-1"
+  dateencoding="iso8601" langencoding="iso639-2b"
+  repositoryencoding="iso15511">
+    <eadid countrycode="us" mainagencycode="nyhutca">
+    nyhutca_198</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper>Paul Fulton Kelly Collection</titleproper>
+        <author>Pamela Griffin-Hansen</author>
+      </titlestmt>
+      <publicationstmt>
+        <date>2021-07-19</date>
+        <publisher>Huntington Town Clerk Archives</publisher>
+        <address>
+          <addressline>Town Hall</addressline>
+          <addressline>100 Main Street</addressline>
+          <addressline>Huntington, NY</addressline>
+          <addressline>New York</addressline>
+          <addressline>11743-6991</addressline>
+          <addressline>United States</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jennifer Palmentiero</creation>
+      <langusage>
+        <language langcode="eng">English</language>
+      </langusage>
+      <descrules>Describing Archives: a Content
+      Standard</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="Series">
+    <did>
+      <unittitle label="Title">Paul Fulton Kelly
+      Collection</unittitle>
+      <unitid></unitid>
+      <origination>
+        <corpname xmlns:xlink="http://www.w3.org/1999/xlink"
+        source="lcnaf" authfilenumber="nyhutca"
+        xlink:type="locator"
+        xlink:href="http://id.loc.gov/vocabulary/organizations/nyhutca">
+        Huntington Town Clerk Archives</corpname>
+      </origination>
+      <origination>
+        <persname source="local">Kelly, Paul Fulton</persname>
+      </origination>
+      <origination>
+        <persname source="local">Metcalf, Rex</persname>
+      </origination>
+      <origination>
+        <corpname source="local">Huntington Vietnam War Memorial
+        Committee</corpname>
+      </origination>
+      <physdesc>
+        <extent>5.5 linear inches</extent>
+      </physdesc>
+      <langmaterial>
+        <language langcode="eng">English</language>
+      </langmaterial>
+      <abstract>The Paul Fulton Kelly Collection relates to the
+      Huntington Town Division of Veterans Affairs. The records
+      described in this finding aid are arranged in chronological
+      order and cover the years 1957-2003. This single level series
+      of Record Group 21- Accessions has a total length of 5 1/2
+      linear inches.</abstract>
+      <unitdate type="inclusive" normal="1957/2003">
+      1957-2003</unitdate>
+      <repository>
+        <corpname>Huntington Town Clerk Archives</corpname>
+        <address>
+          <addressline>Town Hall</addressline>
+          <addressline>100 Main Street</addressline>
+          <addressline>Huntington, NY</addressline>
+          <addressline>New York</addressline>
+          <addressline>11743-6991</addressline>
+          <addressline>United States</addressline>
+        </address>
+      </repository>
+    </did>
+    <accessrestrict>
+      <p>APPOINTMENT REQUIRED FOR VIEWING MATERIALS ONSITE. Inquire
+      at the Huntington Town Clerk's Archives (email:
+      amattheou@huntingtonNY.gov)</p>
+    </accessrestrict>
+    <userestrict>
+      <p>Collection is open for research under the conditions of
+      the Records Access Policy. Copyright has been assigned to the
+      Huntington Town Clerk’s Archives and permission to quote and
+      publish should be submitted in writing to the Huntington Town
+      Clerk’s Archives or by email to the archivist.</p>
+    </userestrict>
+    <bioghist>
+      <p>Paul Fulton Kelly was born August 13, 1943, in Flushing
+      Queens, New York, to parents Patrick and Viola Kelly. Paul
+      spent his younger years in the unincorporated village of
+      Great Neck with his three siblings their widowed mother.
+      After completing St. Mary’s High School in Manhasset, Paul
+      attended the College of Santa Fe, New Mexico, where he
+      received his undergraduate degree in education in 1966, and
+      then attended Northern Arizona University where he obtained a
+      Masters in elementary education, with a minor in history.
+      Paul also attended Hofstra University, and received a
+      professional diploma in the field of teaching reading. He
+      then attended St. John’s University, where he earned a
+      professional diploma in administration and supervision.</p>
+      <p>After college, Paul taught for two years, and then
+      enlisted in the Regular US Army. After military training,
+      Paul was deployed to the Republic of South Vietnam. In 1969,
+      Paul was assigned to Company "C" (Charlie Company), 1/52nd
+      198th Light Infantry Brigade, Americal Division (23rd
+      Infantry Division), which fought the Japanese in the Pacific
+      during WWII. He engaged in active combat and was awarded the
+      bronze star for his meritorious service in a war zone.</p>
+      <p>On February 4, 1970, right before Paul was to return home,
+      he was assigned to Headquarters Company, 1st Battalion, 52nd
+      Infantry, 198th Light Infantry Brigade, and was awarded the
+      bronze star medal with “V Device for Valor” for his display
+      of heroism in connection with ground operations against a
+      hostile force in the Republic of South Vietnam. The Bronze
+      Star medal with “V” Device award was announced in a letter
+      dated February 16, 1970 to Paul Fulton Kelly from Colonel T.
+      H. Tackaberry: On [February 4, 1970], sergeant, Kelly was
+      leading the patrol along the crest of a ridgeline near
+      Lending Zone Bayonet when he spotted several enemy soldiers.
+      Reacting immediately, Sergeant Kelly, engaged the insurgents
+      with effective suppressive fire. When the friendly element
+      came under enemy automatic weapons fire, Sergeant Kelly,
+      disregarding the danger involved, remained in his exposed
+      position as he threw a hand grenade into the enemy placement
+      and then directed his men to form a tight defensive
+      perimeter. After suppressing the hostile fire, Sergeant Kelly
+      led a sweep of the area which resulted in the capture of
+      valuable enemy documents, weapons, and equipment. His timely
+      and courageous actions prevented the enemy force from
+      attempting to attach the fire support base. Sergeant Kelly’s
+      personal heroism, professional competence, and devotion to
+      duty are in keeping with the highest traditions of the
+      military service, and reflect great credit upon himself, the
+      Americal division, and the United States Army. (pers. comm.
+      to Paul Fulton Kelly).</p>
+      <p>In the spring of 1970, after his heroic service in
+      Vietnam, Paul accepted an elementary school teaching position
+      at the Garden City Public School District in New York, where
+      he taught until his retirement. Paul spent most of his career
+      as an elementary school Science Specialist/Consultant at
+      Stratford Avenue and Homestead Schools on the West Side of
+      Garden City.</p>
+      <p>On September 30, 1972, Paul married his elementary school
+      sweetheart, Catherine Mary Scanlan, at St. Aloysius Catholic
+      Church, Great Neck. The newlyweds moved to Huntington Station
+      where they have now live for over 44 years. Paul and
+      Catherine are the proud parents of three children and two
+      grandchildren.</p>
+      <p>Paul is active in the veterans’ community. He is currently
+      the Vice President of the Board of Directors, Nathan Hale
+      Veterans of Foreign Wars Post 1469, as well as a member of
+      several other veterans groups including the Combat
+      Infantrymen's Association, American Legion Post 360, and the
+      Vietnam Veterans of America. Paul is also the chairman of the
+      Vietnam Committee, and the Town of Huntington Veterans
+      Advisory Board. Paul serves as the liaison between the Town
+      of Huntington Veterans Advisory Board and the Huntington Town
+      Supervisor. Paul was also a board member of the Huntington
+      Vietnam War Memorial Committee, with his friend and fellow
+      Vietnam Veteran Rex Metcalf, the board chairman. Paul became
+      chairman of the board, after Rex resigned as the chairman,
+      just prior to the dedication of the Town of Huntington
+      Vietnam Wall. The majority of the collection held by the
+      Huntington Vietnam War Memorial Committee is composed of
+      materials that were given to Paul by Rex’s wife, Patricia,
+      after Rex passed away.</p>
+    </bioghist>
+    <scopecontent>
+      <p>The Paul Fulton Kelly Collection relates to the Huntington
+      Town Division of Veterans Affairs. The records described in
+      this finding aid are arranged in chronological order and span
+      the years 1957 to 2003. The total length of this collection
+      is 5 1/2 linear inches. The Paul Fulton Kelly Collection is
+      the history of the work of the Huntington Vietnam War
+      Memorial Committee.</p>
+      <p>This single series collection of subject files contains
+      correspondence, loose papers, steering documents,
+      photographs, newspaper clippings, blueprints, and a bound
+      oral history project. The collection also includes a history
+      and the combined efforts of the Huntington Vietnam War
+      Memorial Committee and the "Huntington Women In Support of
+      Our Men In Vietnam." Paul mentioned that a weather resistant
+      container of sealed veterans’ names are buried at the Tree
+      Memorial, located at the Village Green on the intersection of
+      Route 25A and Park Avenue. The box is buried in front of a
+      boulder that includes a memorial bronze plaque. Notable items
+      in the collection include the Vietnam Order of Battle by
+      Shelby L. Stanton; a list of women in support of Vietnam and
+      a few that passed away; a list of US military personnel who
+      died (included missing, captured, or declared dead) as a
+      result of the Vietnam conflict, 1957-1994; a New York Times
+      Article dated January 19, 1997 by Diane Ketcham; a record
+      dated September 1970, Long Islander article (Opinion) dated
+      June 12, 1997; perspectives article by Joy Wellman; addendums
+      1-4, Suffolk County Vietnam Memorial Commission Guidelines
+      for Competition-Philosophy and Purpose, Project costs;
+      Suffolk County Vietnam Veterans Memorial Commission
+      correspondence; handwritten rough drafts by Paul F. Kelly (on
+      behalf of the Vietnam War Memorial Committee) to Vietnam
+      Veterans about upcoming fundraisers with an interest in
+      starting a Huntington annual tradition; steering documents
+      with handwritten notes by Paul F. Kelly; Rex Metcalf and Paul
+      F. Kelly photographs; steering document of the committee that
+      include authorization date, revision date, objectives, task
+      list, telephone list, mailing list of organizations,
+      committee members, and interested Vietnam veterans;
+      handwritten notes and attendance sheets with the steering
+      documents; handwritten attendance sheets and donations lists
+      of local businesses that gave donations in the vicinity of
+      Huntington Village; and an oral history project.</p>
+    </scopecontent>
+    <controlaccess xmlns:xlink="http://www.w3.org/1999/xlink">
+      <persname source="local">Kelly, Paul Fulton</persname>
+      <persname source="local">Metcalf, Rex</persname>
+      <corpname source="local">Huntington Vietnam War Memorial
+      Committee</corpname>
+    </controlaccess>
+    <dsc>
+      <c id="c-2-1" level="file">
+        <did>
+          <unittitle>Lists</unittitle>
+          <unitdate type="inclusive" normal="1957/1994">
+          1957-1994</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">1</container>
+        </did>
+      </c>
+      <c id="c-3-1" level="file">
+        <did>
+          <unittitle>Huntington Vietnam War Memorial
+          Committee</unittitle>
+          <unitdate type="inclusive" normal="1969/2003">
+          1969-2003</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">2</container>
+        </did>
+      </c>
+      <c id="c-4-1" level="file">
+        <did>
+          <unittitle>Huntington Women In Support of Our Men In
+          Vietnam</unittitle>
+          <unitdate type="inclusive" normal="1970/1997">
+          1970-1997</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">3</container>
+        </did>
+      </c>
+      <c id="c-5-1" level="file">
+        <did>
+          <unittitle>Vietnam Veterans Memorial</unittitle>
+          <unitdate type="inclusive" normal="1988/1989">
+          1988-1989</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">4</container>
+        </did>
+      </c>
+      <c id="c-6-1" level="file">
+        <did>
+          <unittitle>Correspondence</unittitle>
+          <unitdate type="inclusive" normal="1988/1999">
+          1988-1999</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">5</container>
+        </did>
+      </c>
+      <c id="c-7-1" level="file">
+        <did>
+          <unittitle>Huntington Vietnam War Memorial
+          Committee</unittitle>
+          <unitdate type="inclusive" normal="1996">1996</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">6</container>
+        </did>
+      </c>
+      <c id="c-8-1" level="file">
+        <did>
+          <unittitle>Huntington Vietnam War Memorial
+          Committee</unittitle>
+          <unitdate type="inclusive" normal="1997">1997</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">7</container>
+        </did>
+      </c>
+      <c id="c-9-1" level="file">
+        <did>
+          <unittitle>Huntington Vietnam War Memorial
+          Committee</unittitle>
+          <unitdate type="inclusive" normal="1998">1998</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">8</container>
+        </did>
+      </c>
+      <c id="c-10-1" level="file">
+        <did>
+          <unittitle>Huntington Vietnam War Memorial
+          Committee</unittitle>
+          <unitdate type="inclusive" normal="1999">1999</unitdate>
+          <container type="Box">1</container>
+          <container type="Folder">9</container>
+        </did>
+      </c>
+      <c id="c-11-1" level="file">
+        <did>
+          <unittitle>Suffolk County Blueprints</unittitle>
+          <container type="Box">1</container>
+          <container type="Folder">10</container>
+        </did>
+      </c>
+    </dsc>
+  </archdesc>
+</ead>
